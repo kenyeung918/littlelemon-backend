@@ -11,22 +11,18 @@ __pycache__/
 # Django
 db.sqlite3
 
-# Environment Variables
+# Environment variables
 .env
 
-# IDE
+# VS Code
 .vscode/
-.idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# PyCharm
+.idea/
 
 # Logs
 *.log
 
-# Static files
-staticfiles/
-
-# Migrations cache
-*.sqlite3
+# OS files
+.DS_Store
+Thumbs.db
